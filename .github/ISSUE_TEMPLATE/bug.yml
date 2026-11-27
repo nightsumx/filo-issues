@@ -1,0 +1,46 @@
+name: Bug
+description: 哪里坏了 / Something is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 你做了什么，看到了什么，本来应该是什么样 / What you did, what you saw, what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎么复现 / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: version
+    attributes:
+      label: Filo 版本 / Filo version
+      description: 设置页顶部 / At the top of Settings
+      placeholder: "0.11.5"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 系统 / OS
+      placeholder: "macOS 15.5 (arm64)"
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: 哪个 agent / Which agent
+      multiple: true
+      options: [Claude Code, Codex, Antigravity, OpenCode, pi, Grok, 自己添加的 ACP agent / A custom ACP agent, 和 agent 无关 / Not agent related]
+  - type: textarea
+    id: log
+    attributes:
+      label: 运行日志（可选）/ Run log (optional)
+      description: 设置 → 运行日志 →「复制全部」，密钥已去掉；贴之前可以自己看一遍 / Settings → Run log → Copy all, secrets removed; read it before pasting
+      render: text

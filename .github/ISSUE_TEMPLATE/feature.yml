@@ -1,0 +1,21 @@
+name: 建议 / Feature
+description: 想要什么 / Something you want
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想做成什么事 / What you are trying to do
+      description: 先说问题，再说办法 / The problem first, then the idea
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你想要的样子 / What you have in mind
+  - type: dropdown
+    id: agent
+    attributes:
+      label: 和哪个 agent 有关 / Which agent
+      multiple: true
+      options: [Claude Code, Codex, Antigravity, OpenCode, pi, Grok, 都有关 / All of them]
